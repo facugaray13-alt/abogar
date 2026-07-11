@@ -1,0 +1,408 @@
+[
+  {
+    "id": 1,
+    "pregunta": "Las hipótesis de la ciencia son:",
+    "opciones": [
+      "Conjeturas provisionales basadas en la intuición del investigador",
+      "Conjeturas provisionales bien fundadas que deben ser sometidas a la contrastación empírica",
+      "Afirmaciones verdaderas de carácter general que permiten explicar y predecir",
+      "A y B son correctas"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 2,
+    "pregunta": "La Dogmatica Jurídica:",
+    "opciones": [
+      "Describe las normas coactivas",
+      "Describe las normas sociales",
+      "Prescribe las conductas humanas",
+      "Organiza la administración de los poderes del Estado",
+      "A y B son correctas"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 3,
+    "pregunta": "En la concepción clásica de la ciencia, la experiencia es:",
+    "opciones": [
+      "La fuente y la demostración del conocimiento científico",
+      "Un conocimiento de grado inferior al de la ciencia",
+      "El conocimiento de lo universal, justificado y por sus causas",
+      "El conocimiento de lo mutable y contingente",
+      "B y D son correctas"
+    ],
+    "correcta": 4
+  },
+  {
+    "id": 4,
+    "pregunta": "Para la Escuela Critica, las ciencias sociales deben:",
+    "opciones": [
+      "Partir del principio de la separación entre sujeto y objeto",
+      "Estar orientadas por valores",
+      "Servir de guía para la acción transformadora",
+      "Poner en práctica su capacidad crítica derivada de su neutralidad valorativa",
+      "B y C son correctas",
+      "C y D son correctas"
+    ],
+    "correcta": 4
+  },
+  {
+    "id": 5,
+    "pregunta": "Los diseños cualitativos en ciencias sociales son propios de:",
+    "opciones": [
+      "La hermenéutica",
+      "La Escuela de Frankfurt",
+      "La ciencia en la Edad Moderna",
+      "Los enfoques positivistas",
+      "A y B son correctas"
+    ],
+    "correcta": 4
+  },
+  {
+    "id": 6,
+    "pregunta": "El conocimiento científico a partir de la modernidad es:",
+    "opciones": [
+      "Inexacto",
+      "Confiable y objetivamente probado",
+      "Captado por la observación",
+      "Ninguna es correcta"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 7,
+    "pregunta": "El positivismo lógico",
+    "opciones": [
+      "Surge en el siglo XX",
+      "Tiene una visión inductivista",
+      "Pone el acento en la experiencia",
+      "Le preocupa la coherencia de los enunciados científicos",
+      "Todas son correctas"
+    ],
+    "correcta": 4
+  },
+  {
+    "id": 8,
+    "pregunta": "Para el iusnaturalismo",
+    "opciones": [
+      "La Ciencia Jurídica debe limitarse al estudio de las normas",
+      "La Ciencia Jurídica debe estudiar el derecho natural",
+      "El derecho se funda en la moral",
+      "El contexto histórico es relevante para determinar los valores que fundan el derecho natural",
+      "B y C son correctas",
+      "B y D son correctas"
+    ],
+    "correcta": 4
+  },
+  {
+    "id": 9,
+    "pregunta": "Kelsen se propuso",
+    "opciones": [
+      "Vincular la ciencia jurídica a la física social siguiendo las ideas del positivismo comteano",
+      "Crear una ciencia del derecho cuyo objeto fuera el derecho positivo",
+      "Analizar los hechos sociales vinculados a la norma de manera rigurosa",
+      "Relacionar las normas jurídicas con los contextos económicos, políticos y sociales",
+      "Ninguna es correcta"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 10,
+    "pregunta": "En la Edad Media, la Universidad de Padua se caracterizó por:",
+    "opciones": [
+      "Buscar un método donde se sintetice la experiencia y la búsqueda racional inaugurado el método inductivo",
+      "Ordenar la legislación en la que se mezclaban normas romanas, árabes, canónicas y feudales",
+      "Organizar los estudios de derecho",
+      "Revisar los manuscritos griegos y romanos"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 11,
+    "pregunta": "La técnica para Aristóteles",
+    "opciones": [
+      "Permitía aprovechar los conocimientos científicos para beneficio de los ciudadanos libres",
+      "Era un saber destinado a los habitantes de menor jerarquía",
+      "Tenía como objeto la búsqueda de las esencias universales",
+      "Permitía la comprensión del cosmos",
+      "B y D son correctas"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 12,
+    "pregunta": "Para la concepción moderna de la ciencia, el conocimiento científico",
+    "opciones": [
+      "Deriva de la intuición y la imaginación",
+      "Debe ser probado por medio de un método riguroso",
+      "Se formula mediante enunciados generales llamados leyes que han sido contrarrestados empíricamente",
+      "Es parte de una cosmovisión filosófica",
+      "B y C son correctas"
+    ],
+    "correcta": 4
+  },
+  {
+    "id": 13,
+    "pregunta": "Para los medievales la fuente del conocimiento es:",
+    "opciones": [
+      "La experiencia",
+      "La razón",
+      "Dios",
+      "Todas son correctas"
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 14,
+    "pregunta": "La ciencia moderna nace durante",
+    "opciones": [
+      "El Renacimiento temprano",
+      "La Edad Media",
+      "La caída de Constantinopla",
+      "El Renacimiento Tardío"
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 15,
+    "pregunta": "“Existen principios morales y de justicia que se pueden conocer por la razón humana”. Esta afirmación es propia de:",
+    "opciones": [
+      "El iusnaturalismo teológico",
+      "El iusnaturalismo racionalista",
+      "El positivismo jurídico",
+      "La Escuela Critica",
+      "A y b son correctas"
+    ],
+    "correcta": 4
+  },
+  {
+    "id": 16,
+    "pregunta": "Cuando los científicos sociales se enmarcan dentro del positivismo, en general, en sus investigaciones:",
+    "opciones": [
+      "Construyen las categorías de análisis en la medida que avanzan en su investigación",
+      "Aplican metodologías cualitativas tales como la entrevista en profundidad o la observación participante",
+      "Planear anticipadamente los procedimientos que se van a utilizar en la investigación",
+      "Buscan interpretar los comportamientos sociales analizando los discursos producidos por los actores sociales",
+      "Utilizan métodos cuantitativos de investigación",
+      "D y E son correctas",
+      "C y E son correctas",
+      "Ninguna es correcta"
+    ],
+    "correcta": 6
+  },
+  {
+    "id": 17,
+    "pregunta": "La postulación del derecho natural como objeto de las ciencias jurídicas corresponde al conocimiento jurídico",
+    "opciones": [
+      "En el modelo naturalista de las ciencias sociales",
+      "En la concepción clásica de las ciencias",
+      "En la concepción moderna de las ciencias",
+      "En la concepción iusnaturalista",
+      "A y D son correctas",
+      "B y D son correctas"
+    ],
+    "correcta": 5
+  },
+  {
+    "id": 18,
+    "pregunta": "Para los neopositivistas las ciencia comienza",
+    "opciones": [
+      "Con observaciones",
+      "Con primeros principios",
+      "Con hipótesis",
+      "Con problemas"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 19,
+    "pregunta": "Las normas jurídicas",
+    "opciones": [
+      "Describen los enunciados normativos",
+      "Prescriben con carácter obligatorio",
+      "Ordenan, permiten y prohíben",
+      "Son expresión de la moral universal",
+      "B y C son correctas",
+      "B, C y D son correctas"
+    ],
+    "correcta": 4
+  },
+  {
+    "id": 20,
+    "pregunta": "Las ciencias jurídicas en un sentido estricto se refieren a:",
+    "opciones": [
+      "La Teoría General del derecho",
+      "La Filosofía del Derecho",
+      "La Dogmática Jurídica",
+      "Todas son correctas"
+    ],
+    "correcta": 2
+  },
+  {
+    "id": 21,
+    "pregunta": "El conflicto es un concepto eje para:",
+    "opciones": [
+      "La Escuela de Frankfurt",
+      "El positivismo jurídico",
+      "El iusnaturalismo",
+      "El neopositivismo",
+      "El historicismo alemán",
+      "A y E son correctas"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 22,
+    "pregunta": "La identificación de la base del sistema es para la propuesta metodológica de Alchourron y Buligyn:",
+    "opciones": [
+      "Un problema axiológico",
+      "Un problema empírico",
+      "Un problema lógico",
+      "Un problema epistemológico",
+      "B y C son correctas"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 23,
+    "pregunta": "El contexto de descubrimiento es aquel que incluye:",
+    "opciones": [
+      "La validación de las hipótesis por parte del científico",
+      "Las motivaciones que impulsan al investigador a formularse problemas",
+      "La contrastación empírica que posibilita considerar que el nuevo conocimiento producido constituye un aporte a la ciencia",
+      "El conjunto de procedimientos que permiten considerar a un conocimiento como la descripción de fenómenos hasta ahora conocidos"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 24,
+    "pregunta": "El concepto de praxis en la Escuela de Frankfurt hace referencia a:",
+    "opciones": [
+      "La capacidad de la racionalidad instrumental para transformar el mundo",
+      "Las acciones que guiadas por la teoría social permiten la transformación social",
+      "El fundamento teórico de la política",
+      "La aplicación de la técnica que hace posible la liberación de los hombres"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 25,
+    "pregunta": "El monismo metodológico caracteriza a:",
+    "opciones": [
+      "El historicismo alemán",
+      "El positivismo",
+      "La hermenéutica",
+      "Las ciencias sociales según la Teoría Crítica",
+      "A y B son correctas"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 26,
+    "pregunta": "Los enunciados normativos son aquellos",
+    "opciones": [
+      "Con los cuales se enuncian las normas",
+      "Que describen las normas",
+      "Que se identifican con el derecho positivo",
+      "Que integran el corpus normativo de un estado",
+      "Ninguna es correcta"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 27,
+    "pregunta": "Tanto en la Edad Antigua como en el Medioevo se consideraba que:",
+    "opciones": [
+      "Los puntos de partida de la ciencia eran provisionales y sujetos a revisión",
+      "La ciencia nacía a partir de la experiencia semántica",
+      "Los puntos de partida de las ciencias eran indiscutibles",
+      "La ciencia debe tener un método riguroso para justificar sus afirmaciones"
+    ],
+    "correcta": 2
+  },
+  {
+    "id": 28,
+    "pregunta": "El movimiento codificador del derecho privado se produce en:",
+    "opciones": [
+      "Europa del siglo XVIII",
+      "Europa al comienza de la modernidad",
+      "América en el siglo de la ilustración",
+      "Europa en el mismo siglo que se desarrolla el pensamiento de Comte y Marx",
+      "Ninguna es correcta"
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 29,
+    "pregunta": "Kelsen sostiene que las Ciencias Normativas se distinguen de las Ciencias Empíricas en que:",
+    "opciones": [
+      "No describen sino prescriben",
+      "Se ocupan del hombre y sus producciones",
+      "Buscan comprender más que explicar",
+      "Tiene como objeto a las normas",
+      "C y D son correctas"
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 30,
+    "pregunta": "Las leyes que formulan las ciencias sociales son:",
+    "opciones": [
+      "Validas para todas las sociedades",
+      "Probabilísticas",
+      "Prescriptivas",
+      "Descriptivas",
+      "A y D son correctas",
+      "B y D son correctas"
+    ],
+    "correcta": 5
+  },
+  {
+    "id": 31,
+    "pregunta": "Según el principio de imputación",
+    "opciones": [
+      "A determinada causa se corresponde un determinado efecto",
+      "A determinada conducta le corresponde determinada sanción",
+      "Se deben imputar los delitos a los culpables y no a los inocentes",
+      "Se debe mantener el orden del universo por lo cual toda transgresión provoca consecuencias impredecibles"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 32,
+    "pregunta": "Para Dilthey el objetivo de las Ciencias del Espíritu es:",
+    "opciones": [
+      "Explicar",
+      "Comprender",
+      "Predecir",
+      "Prescribir",
+      "A y C son correctas",
+      "C y D son correctas"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 33,
+    "pregunta": "Según la teoría critica del derecho, se puede hablar del derecho:",
+    "opciones": [
+      "En un sentido abstracto y genérico",
+      "En su propia dimensión temporal y espacial",
+      "En un tramado cultural especifico",
+      "Todas son correctas",
+      "B y C son correctas"
+    ],
+    "correcta": 4
+  },
+  {
+    "id": 34,
+    "pregunta": "Las primeras Universidades nacen:",
+    "opciones": [
+      "En la Edad Antigua",
+      "En la Edad Media",
+      "En la Edad Moderna",
+      "En la Edad Contemporánea"
+    ],
+    "correcta": 1
+  }
+]

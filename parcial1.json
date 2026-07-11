@@ -1,0 +1,325 @@
+[
+  {
+    "id": 1,
+    "pregunta": "Las palabras que sintetizan la soberanía son:",
+    "opciones": [
+      "a) Autonomía y autodeterminación",
+      "b) Globalización y regionalización",
+      "c) Planificación y control",
+      "d) Solidaridad y pertenencia"
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 2,
+    "pregunta": "Siendo Sobremonte gobernador de Córdoba la UNC fue administrada por:",
+    "opciones": [
+      "a) Los jesuitas.",
+      "b) Los franciscanos.",
+      "c) El clero secular.",
+      "d) La provincia de Córdoba."
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 3,
+    "pregunta": "En la segunda presidencia de Yrigoyen:",
+    "opciones": [
+      "a) Se rebaja el presupuesto militar.",
+      "b) Cerró la caja de convenciones para impedir la fuga de divisas al exterior.",
+      "c) El congreso de 1930 no abrió sesiones legislativas.",
+      "d) Todas son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 4,
+    "pregunta": "Los partidos autonomista y nacionalista surgieron:",
+    "opciones": [
+      "a) Durante la presidencia de avellaneda.",
+      "b) Durante la presidencia de Manuel Quintana.",
+      "c) Durante la separación de Bs As de la confederación.",
+      "d) Durante la gobernación de rosas.",
+      "e) Los partidos federal y unitario"
+    ],
+    "correcta": 2
+  },
+  {
+    "id": 5,
+    "pregunta": "Mientras Perón estuvo en el exilio:",
+    "opciones": [
+      "a) Se abstuvo de participar en la política nacional.",
+      "b) Critico a los grupos armados por promover la violencia.",
+      "c) Defendió el accionar de la guerrilla peronista por considerar que era la vía para lograr el retorno de un proyecto popular a la argentina.",
+      "d) Apoyo los golpes de estado que desplazaron a Frondizi y a Illia."
+    ],
+    "correcta": 2
+  },
+  {
+    "id": 6,
+    "pregunta": "Decimos que el poder es legal cuando:",
+    "opciones": [
+      "a) Es otorgado y ejercido en el marco de un derecho preexistente.",
+      "b) Es consensuado y acordado su ejercicio por la mayoría de la población.",
+      "c) Se ejerce conforme a los valores de justicia y solidaridad.",
+      "d) Todas son correctas."
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 7,
+    "pregunta": "Cuando hablamos de pueblo nos referimos a:",
+    "opciones": [
+      "a) Un grupo de personas unidas por lazo de sangre.",
+      "b) Un grupo de personas unidas por la voluntad política de constituir un estado.",
+      "c) Un grupo de personas unidas por elementos comunes y objetivos y subjetivos.",
+      "d) Habitantes de un territorio."
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 8,
+    "pregunta": "El nacimiento de los estudios jurídicos autónomos en 1791 se caracteriza por:",
+    "opciones": [
+      "a) El probabilismo y el fervor por el regicidio.",
+      "b) El regalismo, el rigorismo y la impugnación del regicidio y la difusión de la teoría del derecho divino de los reyes.",
+      "c) El estudio de la concordancia o divergencias entre el derecho real y el derecho romano.",
+      "d) b y c son correctas",
+      "e) todas son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 9,
+    "pregunta": "Los jesuitas son expulsados en:",
+    "opciones": [
+      "a) 1791",
+      "b) 1768",
+      "c) 1767",
+      "d) 1761"
+    ],
+    "correcta": 2
+  },
+  {
+    "id": 10,
+    "pregunta": "El primer catedrático de instituta fue:",
+    "opciones": [
+      "a) Marqués de Sobremonte",
+      "b) Victorino Rodríguez.",
+      "c) Juan José Igarzabal",
+      "d) José Castelli"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 11,
+    "pregunta": "Entre las propuestas de la universidad para resolver la crisis laboral que implica un mercado de trabajo exigente encontramos:",
+    "opciones": [
+      "a) Promover las carreras no tradicionales.",
+      "b) Incrementar la matricula en las carreras tradicionales.",
+      "c) Estrechar los vínculos con los sectores productivos a fin de formar profesionales que atiendan a su demanda",
+      "d) Promover la emigración de profesionales a fin de evitar la saturación del mercado.",
+      "e) a y c son correctas."
+    ],
+    "correcta": 4
+  },
+  {
+    "id": 12,
+    "pregunta": "En 1807 la universidad sufre una gran transformación al entrar en vigencia la real cedula de Carlos IV emitida en 1800, por lo que:",
+    "opciones": [
+      "a) Se transforma en universidad mayor de San Carlos.",
+      "b) Se inicia el periodo secular.",
+      "c) Es nombrado rector Deán Gregorio Funes",
+      "d) Todas son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 13,
+    "pregunta": "Fueron presidentes por la concordancia:",
+    "opciones": [
+      "a) Uriburu, Justo y Ortiz.",
+      "b) Campora, Perón e Isabel Perón.",
+      "c) Justo, Ortiz y Castillo.",
+      "d) Yrigoyen y Alvear."
+    ],
+    "correcta": 2
+  },
+  {
+    "id": 14,
+    "pregunta": "El peronismo aspiraba a reformar la constitución para:",
+    "opciones": [
+      "a) Modificar un marco jurídico individualista, liberal y decimonónico.",
+      "b) Conseguir la reelección indefinida para presidente.",
+      "c) Incorporar los tratados internacionales de DDHH como derecho interno.",
+      "d) A y b son correctas.",
+      "e) Todas son correctas.",
+      "f) Ninguna es correcta."
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 15,
+    "pregunta": "En los años 80 se desarrolla un nuevo concepto denominado “ciudadanía responsable” este hace referencia a:",
+    "opciones": [
+      "a) Asegurar la igualdad y la pertenencia a una comunidad al individuo.",
+      "b) Reforzar la presencia de derechos y la ausencia de obligaciones.",
+      "c) Reforzar la iniciativa, la confianza, y la autosuficiencia del individuo dentro de una comunidad.",
+      "d) Todas son correctas."
+    ],
+    "correcta": 2
+  },
+  {
+    "id": 16,
+    "pregunta": "Llamamos nación a:",
+    "opciones": [
+      "a) La totalidad de seres que habitan un territorio.",
+      "b) Un grupo humano que comparte elementos comunes y tiene la voluntad política de constituir un estado o de intervenir en su gestión.",
+      "c) El estado jurídicamente organizado",
+      "d) Ninguna es correcta"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 17,
+    "pregunta": "Son derechos humanos de tercera generación:",
+    "opciones": [
+      "a) Los que pueden recaer sobre la humanidad o una comunidad.",
+      "b) Los que solo pueden garantizar con la participación del estado, los ciudadanos y las organizaciones gubernamentales o no gubernamentales.",
+      "c) Derecho a la paz, al desarrollo, al medio ambiente, etc.",
+      "d) Todas son correctas."
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 18,
+    "pregunta": "El control de constitucionalidad es propio de:",
+    "opciones": [
+      "a) Las poliarquías",
+      "b) El estado de derecho",
+      "c) El constitucionalismo",
+      "d) B y c son correctas"
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 19,
+    "pregunta": "Cuál de los siguientes caudillos era tucumano:",
+    "opciones": [
+      "a) Alejandro Heredia",
+      "b) Felipe Ibarra",
+      "c) Rosas.",
+      "d) Perón."
+    ],
+    "correcta": 0
+  },
+  {
+    "id": 20,
+    "pregunta": "Líder riojano que fue asesinado en la ciudad de Olta:",
+    "opciones": [
+      "a) Facundo Quiroga",
+      "b) Felipe Ibarra",
+      "c) Alejandro Heredia",
+      "d) Chacho Peñaloza"
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 21,
+    "pregunta": "Presidente argentino que firma el tratado de paz con Paraguay:",
+    "opciones": [
+      "a) Mitre",
+      "b) Derqui",
+      "c) Sarmiento",
+      "d) Avellaneda"
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 22,
+    "pregunta": "La ley 1597 se conoce como:",
+    "opciones": [
+      "a) Ley de residencia",
+      "b) Ley Sáenz peña",
+      "c) Ley de voto femenino",
+      "d) Ley avellaneda"
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 23,
+    "pregunta": "El 23 de junio de 1935 un acontecimiento dejo perplejo al país. Este fue:",
+    "opciones": [
+      "a) Primer golpe cívico militar",
+      "b) Caída de la bolsa",
+      "c) Inicia la segunda guerra mundial",
+      "d) Es asesinado Bordabehere"
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 24,
+    "pregunta": "La ley Sáenz peña establecía el voto:",
+    "opciones": [
+      "a) Restringido, cantado y a lista completa.",
+      "b) Universal, secreto y obligatorio",
+      "c) Universal, secreto y voluntario",
+      "d) Letrado, secreto y obligatorio"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 25,
+    "pregunta": "el primer triunvirato estuvo conformado por:",
+    "opciones": [
+      "a) Jonte – Rodríguez peña – paso",
+      "b) Jonte – paso – posadas",
+      "c) Sarratea – Chiclana – paso",
+      "d) Paso – Larrea – Chiclana"
+    ],
+    "correcta": 2
+  },
+  {
+    "id": 26,
+    "pregunta": "Principios de la UNC:",
+    "opciones": [
+      "a) Autonomía, autarquía, autarquía y cogobierno",
+      "b) Autonomía, autarquía y cogobierno",
+      "c) Autonomía, autarquía y cogobierno"
+    ],
+    "correcta": 1
+  },
+  {
+    "id": 27,
+    "pregunta": "El pacto de san Nicolás se produce luego de la batalla de:",
+    "opciones": [
+      "a) Cepeda",
+      "b) Pavón",
+      "c) Caseros",
+      "d) San Lorenzo"
+    ],
+    "correcta": 2
+  },
+  {
+    "id": 28,
+    "pregunta": "“el territorio de bs as no podría ser dividido sin el consentimiento de su legislatura”. Esto corresponde a:",
+    "opciones": [
+      "El tratado de pilar",
+      "El pacto federal",
+      "Acuerdo de san Nicolás",
+      "Pacto de san José"
+    ],
+    "correcta": 3
+  },
+  {
+    "id": 29,
+    "pregunta": "En el año 2003 se realizan elecciones, en ellas los dos candidatos más votados fueron:",
+    "opciones": [
+      "Kirchner y Carrio",
+      "Kirchner y Duhalde",
+      "Kirchner y Menem",
+      "Menem y Duhalde"
+    ],
+    "correcta": 2
+  }
+]

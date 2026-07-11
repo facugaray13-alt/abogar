@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IECA - AbogAR</title>
+    
+    <!-- Íconos y configuración para móviles -->
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+    <link rel="manifest" href='data:application/manifest+json,{"name":"AbogAR","short_name":"IECA","start_url":".","display":"standalone","background_color":"#f4f6f9","theme_color":"#2b4c7e","icons":[{"src":"logo.png","sizes":"512x512","type":"image/png"}]}'>
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="IECA">
+
+    <style>
+        :root {
+            --primary: #2b4c7e;
+            --accent: #d32f2f;
+            --bg: #f4f6f9;
+            --card: #ffffff;
+            --text: #333333;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .container {
+            background: var(--card);
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            padding: 24px;
+            width: 100%;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        h1 {
+            color: var(--primary);
+            margin-top: 0;
+            font-size: 24px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        /* Pantalla de Selección */
+        .menu-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .menu-btn {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .menu-btn:active {
+            transform: scale(0.98);
+            background-color: #1f375c;
+        }
+
+        .menu-btn.accent {
+            background-color: #e53935;
+        }
+        .menu-btn.accent:active {
+            background-color: #b71c1c;
+        }
+
+        /* Área del juego (oculta al inicio) */
+        #quiz-screen {
+            display: none;
+            text-align: left;
+        }
+
+        .progress-bar {
+            font-size: 13px;
+            color: #777;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .question {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .option-btn {
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            padding: 14px;
+            border-radius: 10px;
+            text-align: left;
+            font-size: 15px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .option-btn:active {
+            background: #e9ecef;
+        }
+
+        .option-btn.correct {
+            background-color: #d4edda !important;
+            border-color: #28a745 !important;
+            color: #155724;
+            font-weight: bold;
+        }
+
+        .option-btn.incorrect {
+            background-color: #f8d7da !important;
+            border-color: #dc3545 !important;
+            color: #721c24;
+        }
+
+        .action-btn {
+            width: 100%;
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 24px;
+            cursor: pointer;
+            display: none;
+        }
+        /* Botón Volver al Menú */
+        .back-btn {
+            background: none;
+            border: none;
+            color: #666;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            padding: 0;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: color 0.2s;
+        }
+
+        .back-btn:hover, .back-btn:active {
+            color: var(--accent); /* Se pone rojo al tocarlo */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- PANTALLA DE SELECCIÓN -->
+        <div id="menu-screen">
+            <h1>Ingreso Abogacía (IECA)</h1>
+            <p class="subtitle">Seleccioná qué modelo querés practicar hoy:</p>
+            <div class="menu-grid">
+                <button class="menu-btn" onclick="iniciarQuiz('parcial1.json')">📄 Simular Parcial 1</button>
+                <button class="menu-btn accent" onclick="iniciarQuiz('parcial2.json')">📄 Simular Parcial 2</button>
+            </div>
+        </div>
+
+        
+        <!-- PANTALLA DE PREGUNTAS -->
+        <div id="quiz-screen">
+            <!-- BOTÓN AGREGADO ACÁ -->
+            <button class="back-btn" onclick="volverAlMenu()">⬅️ Volver al inicio</button>
+            
+            <div class="progress-bar" id="progress">Pregunta 0 de 0</div>
+            <div class="question" id="question-text">Cargando pregunta...</div>
+            <div class="options-list" id="options-container"></div>
+            <button class="action-btn" id="next-btn" onclick="siguientePregunta()">Siguiente Pregunta ➡️</button>
+        </div>
+    </div>
+
+    <script>
+        let preguntas = [];
+        let indiceActual = 0;
+        let respondido = false;
+
+        // Función que se dispara al tocar un parcial en el menú
+        async function iniciarQuiz(archivoJson) {
+            try {
+                const respuesta = await fetch(archivoJson);
+                if (!respuesta.ok) throw new Error("No se encontró el archivo");
+                
+                preguntas = await respuesta.json();
+                
+                // Mezclamos las preguntas al azar de forma general
+                preguntas.sort(() => Math.random() - 0.5);
+                
+                // Transición de pantallas
+                document.getElementById('menu-screen').style.display = 'none';
+                document.getElementById('quiz-screen').style.display = 'block';
+                
+                indiceActual = 0;
+                mostrarPregunta();
+            } catch (error) {
+                alert("Error al cargar este parcial. Asegurate de haber generado el archivo " + archivoJson + " con el script de Python.");
+            }
+        }
+
+        function mostrarPregunta() {
+            respondido = false;
+            document.getElementById('next-btn').style.display = 'none';
+            
+            const q = preguntas[indiceActual];
+            document.getElementById('progress').innerText = `Pregunta ${indiceActual + 1} de ${preguntas.length}`;
+            document.getElementById('question-text').innerText = q.pregunta;
+            
+            const container = document.getElementById('options-container');
+            container.innerHTML = '';
+            
+            // Mezclamos también las opciones internas de la pregunta para máxima dificultad
+            let opcionesMezcladas = q.opciones.map((opcion, index) => {
+                return { texto: opcion, esCorrecta: (index === q.correcta) };
+            });
+            opcionesMezcladas.sort(() => Math.random() - 0.5);
+            
+            opcionesMezcladas.forEach((obj) => {
+                const btn = document.createElement('button');
+                btn.className = 'option-btn';
+                btn.innerText = obj.texto;
+                btn.onclick = () => verificarRespuesta(obj.esCorrecta, btn);
+                container.appendChild(btn);
+            });
+        }
+
+        function verificarRespuesta(esCorrecta, botonSeleccionado) {
+            if (respondido) return;
+            respondido = true;
+            
+            const botones = document.querySelectorAll('.option-btn');
+            
+            if (esCorrecta) {
+                botonSeleccionado.classList.add('correct');
+            } else {
+                botonSeleccionado.classList.add('incorrect');
+                // Revelar la respuesta correcta en verde
+                botones.forEach(btn => {
+                    const q = preguntas[indiceActual];
+                    if (btn.innerText === q.opciones[q.correcta]) {
+                        btn.classList.add('correct');
+                    }
+                });
+            }
+            
+            document.getElementById('next-btn').style.display = 'block';
+        }
+
+        function siguientePregunta() {
+            indiceActual++;
+            if (indiceActual < preguntas.length) {
+                mostrarPregunta();
+            } else {
+                alert("¡Felicidades! Completaste todo este modelo de examen.");
+                // Volver al menú inicial
+                document.getElementById('quiz-screen').style.display = 'none';
+                document.getElementById('menu-screen').style.display = 'block';
+            }
+        }
+        function volverAlMenu() {
+            // Confirmamos por las dudas si ya iba avanzado para que no lo toque sin querer
+            if (indiceActual > 0 && !confirm("¿Seguro que querés salir? Vas a perder el progreso de este intento.")) {
+                return;
+            }
+            // Oculta las preguntas y muestra el menú de selección
+            document.getElementById('quiz-screen').style.display = 'none';
+            document.getElementById('menu-screen').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
